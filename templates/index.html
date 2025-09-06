@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+{% block content %}
+    <h2>Welcome to MSM Bank ATM</h2>
+    <p><b>Please login or register to continue.</b></p><br>
+    <div class="butn">
+        <a class="btn-link" href="{{ url_for('login') }}">Login</a>
+        <a class="btn-link" href="{{ url_for('register') }}">Register</a>
+    </div>
+{% endblock %}

@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+ <div class="containercard">
+    <h2>Hello {{ username }}</h2>
+    <p><b>Balance:</b> {{ balance }}</p>
+    <h3>Deposit</h3>
+    <form method="post" action="{{ url_for('deposit') }}">
+        <input type="number" name="amount" step="0.01" required>
+        <button type="submit">Deposit</button>
+    </form>
+
+    <h3>Withdraw</h3>
+    <form method="post" action="{{ url_for('withdraw') }}">
+        <input type="number" name="amount" step="0.01" required>
+        <button type="submit">Withdraw</button>
+    </form>
+
+    
+ </div>
+{% endblock %}

@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Login{% endblock %}
+{% block content %}
+<div class="container">
+    <h2>Login</h2>
+    <form method="post">
+        <label>Username:</label>
+        <input type="text" placeholder="Enter your username" name="username" required>
+        <label>Password:</label>
+        <input type="password" placeholder="Enter Password" name="password" required>
+        <button type="submit">Login</button>
+    </form>
+</div>
+{% endblock %}

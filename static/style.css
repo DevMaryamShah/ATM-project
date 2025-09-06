@@ -1,0 +1,165 @@
+body {
+    margin: 0;
+    background-color: lightslategray;
+}
+
+/* Main layout */
+.main-layout {
+    display: flex;
+    height: 100vh;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+/* Left Side (Intro) */
+.intro {
+    width: 50%;
+    padding: 40px;
+    background-color: #dbeeff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+.main-title {
+    font-size: 3em;
+    font-weight: bold;
+    color: #003366;
+    margin-bottom: 10px;
+}
+
+.slogan {
+    font-size: 1.2em;
+    font-style: italic;
+    color: #333;
+    margin-top: 10px;
+}
+
+/* Right Side (Container) */
+.container {
+  width: 50%;
+  background-color: lightsteelblue;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* Align children to top */
+}
+.containercard{
+  background-color: lightsteelblue;
+    padding:20px 25px;
+    border-radius: 25px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    width:500px;
+  
+}
+
+
+
+/* Header */
+header h2 {
+    font-size: 2em;
+    color: #003366;
+    margin-bottom: 10px;
+}
+
+.nav-buttons {
+    margin-bottom: 20px;
+}
+
+.nav-buttons a {
+    text-decoration: none;
+}
+
+.nav-buttons button {
+    margin-right: 10px;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav-buttons button:hover {
+    background-color: #0056b3;
+}
+
+/* Content Area */
+#content-area {
+    flex-grow: 1;
+}
+
+#content-area input {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#content-area button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#content-area button:hover {
+    background-color: #0056b3;
+}
+
+/* Action Buttons (Home page) */
+.action-buttons button {
+    margin-right: 10px;
+    padding: 10px 20px;
+    background-color: #0056b3;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.action-buttons button:hover {
+    background-color: #003f80;
+}
+.butn {
+    margin-top: 15px;
+}
+
+.butn .btn-link {
+    display: inline-block;
+    margin-right: 10px;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.butn .btn-link:hover {
+    background-color: #0056b3;
+}
+
+
+/* Logout link styling */
+.logout-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.logout-link:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}

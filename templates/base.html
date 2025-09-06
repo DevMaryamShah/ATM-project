@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}MSM Bank{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="main-layout">
+        <!-- Left Side: Branding -->
+        <div class="intro">
+            <h1 class="main-title">MSM WORLD BANK</h1>
+            <p class="slogan">
+                "<b>MSM BANK</b>, Where your money grows safely, and your dreams become reality."
+            </p>
+        </div>
+
+        <!-- Right Side: Interactive Container -->
+        <div class="container">
+            <header>
+                <h2>MSM Bank ATM</h2>
+                <nav class="nav-buttons">
+                    <a href="{{ url_for('index') }}"><button>Home</button></a>
+                    <a href="{{ url_for('login') }}"><button>Login</button></a>
+                    <a href="{{ url_for('register') }}"><button>Register</button></a>
+                    {% if session.get('user_id') %}
+                        <a href="{{ url_for('dashboard') }}"><button>Dashboard</button></a>
+                        <a href="{{ url_for('logout') }}"><button>Logout</button></a>
+                    {% endif %}
+                </nav>
+            </header>
+
+            <main id="content-area">
+                {% block content %}{% endblock %}
+            </main>
+        </div>
+    </div>
+</body>
+</html>
